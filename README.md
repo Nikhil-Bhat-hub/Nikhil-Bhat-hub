@@ -70,7 +70,7 @@
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Nikhil-Bhat-hub&amp;hide_border=true&amp;background=0D1117&amp;ring=367588&amp;fire=3EB489&amp;currStreakLabel=008080&amp;currStreakNum=3EB489&amp;sideLabels=367588&amp;sideNums=3EB489&amp;dates=8B949E"
+    src="https://streak-stats.demolab.com?user=Nikhil-Bhat-hub&hide_border=true&background=0D1117&ring=367588&fire=3EB489&currStreakLabel=008080&currStreakNum=3EB489&sideLabels=367588&sideNums=3EB489&dates=8B949E"
     height="180"
     alt="GitHub contribution streak"
   />
@@ -78,7 +78,7 @@
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil-Bhat-hub&amp;bg_color=0d1117&amp;color=3EB489&amp;line=008080&amp;point=367588&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil-Bhat-hub&bg_color=0d1117&color=3EB489&line=008080&point=367588&area=true&hide_border=true&custom_title=Contribution%20Activity"
     width="95%"
     alt="GitHub contribution activity graph"
   />
